@@ -9,8 +9,12 @@ struct ContentView: View {
             ean: "product_ean",
             distId: "product_distId",
             isoCode: "product_isoCode",
-            flIsoCode: "product_flIsoCode"
-        )
+            flIsoCode: "product_flIsoCode",
+            brand: "product_brand",
+            title: "product_title",
+            price: "product_price",
+            currency: "product_currency"
+        ), baseURL: URL(string: "https://www.example.com")!
     )
     @State private var webViewHeight: CGFloat = 0
     
