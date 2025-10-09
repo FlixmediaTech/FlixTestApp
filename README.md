@@ -67,7 +67,11 @@ struct FlixTestApp: App {
         distId: "product_distId",
         isoCode: "product_isoCode",
         flIsoCode: "product_flIsoCode"
-    )
+        brand: "product_brand",
+        title: "product_title",
+        price: "product_price",
+        currency: "product_currency"
+        ), baseURL: URL(string: "https://www.example.com")!
 )
 ```
 
@@ -198,9 +202,13 @@ You have two integration paths:
   - `distId` – Distributor/Retailer identifier
   - `isoCode`
   - `flIsoCode`
+  - `brand`
+  - `title`
+  - `price`
+  - `currency`
 - **WebViewConfiguration**
   - `productParams` – The parameters above
-  - `baseURL` (optional) – Base URL for resolving relative assets/links in HTML
+  - `baseURL` – Base URL for resolving relative assets/links in HTML
 
 ---
 
