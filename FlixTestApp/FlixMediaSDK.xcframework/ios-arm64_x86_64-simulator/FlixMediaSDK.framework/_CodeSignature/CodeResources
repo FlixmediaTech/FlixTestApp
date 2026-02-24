@@ -6,51 +6,51 @@
 	<dict>
 		<key>Info.plist</key>
 		<data>
-		urtQHyOT/1g2JS62mMGq17Tz4x0=
+		v/BEzqrQJ4u0KnV4k8S2CVU1eHw=
 		</data>
 		<key>Modules/FlixMediaSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		FV/bRdCFBS76p027CkTNHt5LMV4=
+		uwxWKJUJ5RxcaiOVZEgTMCkQzMo=
 		</data>
 		<key>Modules/FlixMediaSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		YzMY2iLNfWiayNayN4IH7WdtBFQ=
+		xGWQOa+q5DLItUPpji7YTl08ArE=
 		</data>
 		<key>Modules/FlixMediaSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		U21bu7Oncd73+3npQwY7RTDDEQ4=
+		upIN+HeMTk6hNqBeHUXpfBREE8k=
 		</data>
 		<key>Modules/FlixMediaSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		YzMY2iLNfWiayNayN4IH7WdtBFQ=
+		xGWQOa+q5DLItUPpji7YTl08ArE=
 		</data>
 		<key>Modules/FlixMediaSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		bnq0xrOb018lY5vSS5hrRuJP3+k=
+		DNNFPt0zNNUgmp5Q1ttnX3dgW4Y=
 		</data>
 		<key>Modules/FlixMediaSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		FV/bRdCFBS76p027CkTNHt5LMV4=
+		uwxWKJUJ5RxcaiOVZEgTMCkQzMo=
 		</data>
 		<key>Modules/FlixMediaSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		EOq35k0BaLxxcLIydDJJW0j48Lk=
+		Br7gE/A6XtqyWyUS2C4uRcCVqhM=
 		</data>
 		<key>Modules/FlixMediaSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		D5mba8pLU7v9AwBuoLKfVhvVmpE=
+		HekAZ1TtoNmMe5gS3T+/DYRUNbQ=
 		</data>
 		<key>Modules/FlixMediaSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		EOq35k0BaLxxcLIydDJJW0j48Lk=
+		Br7gE/A6XtqyWyUS2C4uRcCVqhM=
 		</data>
 		<key>Modules/FlixMediaSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		ddWJrcrZ3gKrhjOrgXEobwKjKK8=
+		PFanJDiGrB52RQFhyS8NtlTAaoY=
 		</data>
 		<key>README.md</key>
 		<data>
-		n70F1m/n/eaEqrCBslO1gFug5sk=
+		KkFPHp70crL4RFdCtJjSKZQ/Dkc=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -59,77 +59,77 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			GgPMY9WpO10QT+9e29unSLHpRyt1/6V/EzMfw9rCCsk=
+			lyV6WZFyHUtZu7vd8mTFMOVPr2WHQSeXTpmkYtTYelI=
 			</data>
 		</dict>
 		<key>Modules/FlixMediaSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			NKHlXxcNCkHm2G51xlw5tk8nHtj2ldLZNDlVa+HSBzI=
+			xvy+Y5TNbYKm4zBrCqU8PET25yCyJAtpYLdgkuJSSu4=
 			</data>
 		</dict>
 		<key>Modules/FlixMediaSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			8L4PiQdN91N+hs1cpNhZSqhOgjpnpM3id9hN9ICYR5M=
+			iyv3dnwT1V0MPJ4C+F8cLXFrpkRxKAwgqFRyW5Rpe5E=
 			</data>
 		</dict>
 		<key>Modules/FlixMediaSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			NKHlXxcNCkHm2G51xlw5tk8nHtj2ldLZNDlVa+HSBzI=
+			xvy+Y5TNbYKm4zBrCqU8PET25yCyJAtpYLdgkuJSSu4=
 			</data>
 		</dict>
 		<key>Modules/FlixMediaSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			qtLhY88ENiA9SrHIMsb8MAcg8RrxYAYx/E3u+vsp2kU=
+			fi0a6tRQhPkizOgrbDixzxPME35r32Zc3LyzWhaOgUY=
 			</data>
 		</dict>
 		<key>Modules/FlixMediaSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			GgPMY9WpO10QT+9e29unSLHpRyt1/6V/EzMfw9rCCsk=
+			lyV6WZFyHUtZu7vd8mTFMOVPr2WHQSeXTpmkYtTYelI=
 			</data>
 		</dict>
 		<key>Modules/FlixMediaSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			OTCu5zSVOSVYhMioTez0LWcEvPP0zqymHV9Bb1LtsIE=
+			6Kti6Bt57by+HorW6RqQkjIXXRQSx06tNLwhJTqlHr8=
 			</data>
 		</dict>
 		<key>Modules/FlixMediaSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			pMtjtfmqqY936hQXZ3HqwQy82ss4HbLwoKvj3jCr1ns=
+			Rv0ZVNPoJiq6rCyQEvjE/2VkPvIlDhR3JNXamgY3dyQ=
 			</data>
 		</dict>
 		<key>Modules/FlixMediaSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			OTCu5zSVOSVYhMioTez0LWcEvPP0zqymHV9Bb1LtsIE=
+			6Kti6Bt57by+HorW6RqQkjIXXRQSx06tNLwhJTqlHr8=
 			</data>
 		</dict>
 		<key>Modules/FlixMediaSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			J/5RFDAkt8171ART+5OmIQk+tOLrAh8ct8wOgmsp/L8=
+			6IaOobcTTeJK/b59OgE8TBGEE51HuvP58j8m8PWORI4=
 			</data>
 		</dict>
 		<key>README.md</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			MBXsaX5qC0Nb7tkaFFV67hXgibjxfD+HeCSUp9G9qks=
+			XBZGYIVB5ObNi7zEk0xvlt8xGoX8wClr5AB8rllKnM0=
 			</data>
 		</dict>
 	</dict>

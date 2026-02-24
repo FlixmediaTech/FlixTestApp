@@ -44,7 +44,8 @@ struct FlixTestApp: App {
                         do {
                             try await FlixMedia.shared.initialize(
                                 username: "username",
-                                password: "password"
+                                password: "password",
+                                useSandbox: false
                             )
                             isInitialized = true
                         } catch {
@@ -184,6 +185,7 @@ The **FlixMedia iOS SDK** embeds syndicated product content (images, videos, ric
 
 ## Initialization
 - Initialize the SDK once (typically at app start) using your Flix credentials.
+- You can also add `useSandbox` flag if you want to use test environment.
 - The SDK securely caches an ID token; if present and valid, re-authentication is skipped.
 
 ---

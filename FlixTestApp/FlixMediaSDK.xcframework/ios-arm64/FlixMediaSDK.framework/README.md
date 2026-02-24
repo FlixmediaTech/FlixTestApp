@@ -20,6 +20,7 @@ The **FlixMedia iOS SDK** embeds syndicated product content (images, videos, ric
 - Public types:
   - `FlixMedia` (SDK entry point)
   - `FlixWebView` (SwiftUI wrapper over `WKWebView`)
+  - `FlixWebViewLogger` (optional JS log bridge)
   - `WebViewConfiguration` (immutable configuration)
   - `ProductRequestParameters` (product identifiers & locale)
   - `WebViewState` (loading state enum)
@@ -46,6 +47,19 @@ The **FlixMedia iOS SDK** embeds syndicated product content (images, videos, ric
 ## Initialization
 - Initialize the SDK once (typically at app start) using your Flix credentials.
 - The SDK securely caches an ID token; if present and valid, re-authentication is skipped.
+- Use `useSandbox: true` to target the **alpha** environment (defaults to production).
+
+```swift
+import FlixMediaSDK
+
+Task {
+    try await FlixMedia.shared.initialize(
+        username: "<your-username>",
+        password: "<your-password>",
+        useSandbox: false
+    )
+}
+```
 
 ---
 
@@ -53,6 +67,35 @@ The **FlixMedia iOS SDK** embeds syndicated product content (images, videos, ric
 You have two integration paths:
 - **FlixWebView** (recommended): A SwiftUI view that loads and renders syndicated content, manages height automatically, and surfaces loading/error states.
 - **Raw HTML**: Obtain the HTML string and render it in your own `WKWebView` or custom web view when you need full control (e.g., non-SwiftUI stacks, complex containers).
+
+```swift
+let params = ProductRequestParameters(
+    mpn: "ABC-123",
+    ean: "1234567890123",
+    distId: "your-dist-id",
+    isoCode: "en",
+    flIsoCode: "US",
+    brand: "Brand",
+    title: "Product Title",
+    price: "199.99",
+    currency: "USD"
+)
+
+let config = WebViewConfiguration(
+    productParams: params,
+    baseURL: URL(string: "https://example.com")!
+)
+
+FlixWebView(
+    configuration: config,
+    onHeightChange: { height in
+        // Update your layout if needed
+    },
+    onStateChange: { state in
+        // loading / loaded / error
+    }
+)
+```
 
 ---
 
@@ -63,9 +106,13 @@ You have two integration paths:
   - `distId` – Distributor/Retailer identifier
   - `isoCode`
   - `flIsoCode`
+  - `brand`
+  - `title`
+  - `price`
+  - `currency`
 - **WebViewConfiguration**
   - `productParams` – The parameters above
-  - `baseURL` (optional) – Base URL for resolving relative assets/links in HTML
+  - `baseURL` – Base URL for resolving relative assets/links in HTML
 
 ---
 
@@ -82,6 +129,17 @@ You have two integration paths:
 - `invalidStatusCode(Int)`, `serverError(message:)`
 - Token lifecycle: `emptyToken`, `tokenNotFound`, `refreshFailed`
 - Transport/format: `invalidResponse`, `malformedURL`
+
+---
+
+## Privacy & Tracking
+- The SDK uses AppTrackingTransparency to access the IDFA when authorized.
+- If tracking is not authorized, it falls back to IDFV.
+
+---
+
+## External Links
+- Link taps inside `FlixWebView` show a confirmation alert and open in Safari when confirmed.
 
 ---
 
