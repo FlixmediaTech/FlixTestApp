@@ -93,8 +93,11 @@ ScrollView {
 ### 6. Add FlixWebView inside your scrollview
 
 ```
+@State private var logger = FlixWebViewLogger()
+
 FlixWebView(
     configuration: configuration,
+    logger: logger,
     onHeightChange: { height in
         withAnimation {
             webViewHeight = height
@@ -130,6 +133,7 @@ The syndicated product content should appear inside your scroll view with dynami
 - Download the SDK from the **Releases** section.  
 - Ensure credentials (`username`, `password`) are valid.  
 - Product parameters (`mpn`, `ean`, etc.) must match actual content available in FlixMedia.  
+- `FlixWebViewLogger` is optional and can be used to pass app/webview events (e.g. analytics events such as `cartButtonTapped`).  
 - The demo uses **SwiftUI**, but the SDK can also be used with **UIKit**.  
 
 
@@ -160,6 +164,7 @@ The **FlixMedia iOS SDK** embeds syndicated product content (images, videos, ric
 - Public types:
   - `FlixMedia` (SDK entry point)
   - `FlixWebView` (SwiftUI wrapper over `WKWebView`)
+  - `FlixWebViewLogger` (optional app/webview event bridge)
   - `WebViewConfiguration` (immutable configuration)
   - `ProductRequestParameters` (product identifiers & locale)
   - `WebViewState` (loading state enum)
@@ -194,6 +199,22 @@ The **FlixMedia iOS SDK** embeds syndicated product content (images, videos, ric
 You have two integration paths:
 - **FlixWebView** (recommended): A SwiftUI view that loads and renders syndicated content, manages height automatically, and surfaces loading/error states.
 - **Raw HTML**: Obtain the HTML string and render it in your own `WKWebView` or custom web view when you need full control (e.g., non-SwiftUI stacks, complex containers).
+
+### Optional Logger (`FlixWebViewLogger`)
+`FlixWebView` accepts an optional `logger:` parameter. Use it to pass events between the app and web content (for example analytics events such as `cartButtonTapped`).
+
+```swift
+let logger = FlixWebViewLogger()
+
+FlixWebView(
+    configuration: config,
+    logger: logger
+)
+
+Task {
+    try? await logger.callLogFromApp("cartButtonTapped")
+}
+```
 
 ---
 
@@ -239,4 +260,3 @@ You have two integration paths:
 
 ## License
 © FlixMedia. All rights reserved.
-
