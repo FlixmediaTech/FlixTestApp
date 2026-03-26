@@ -2262,7 +2262,7 @@
       "kind": "StringLiteral",
       "offset": 541,
       "length": 7,
-      "value": "\"1.0.3\""
+      "value": "\"1.0.4\""
     },
     {
       "filePath": "\/Users\/jacekdogiel\/Desktop\/FlixMediaSDK\/FlixMediaSDK\/Utils\/KeychainHelper.swift",
